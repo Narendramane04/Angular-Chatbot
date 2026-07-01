@@ -1,0 +1,8 @@
+<div class="chat-input">
+  <input
+    type="text"
+    placeholder="Message Angular Chatbot..."
+     [(ngModel)]="message" (keyup.enter)="send()"/>
+
+  <button (click)="send()">Send</button>
+</div>

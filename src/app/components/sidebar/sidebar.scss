@@ -1,0 +1,76 @@
+.sidebar {
+  width: 260px;
+  height: 89vh;
+  background: #4f586b;
+  color: white;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  border-radius: 10px;
+}
+
+h2 {
+  margin-bottom: 20px;
+}
+
+.new-chat {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #10a37f;
+  color: white;
+  cursor: pointer;
+}
+
+.history {
+  margin-top: 30px;
+  color: #bbb;
+}
+
+.history {
+  margin-top: 30px;
+  overflow-y: auto;
+}
+
+.history ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.history li {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+
+  padding: 12px 15px;
+  margin: 8px 0;
+
+  border-radius: 10px;
+  cursor: pointer;
+
+  transition: all .2s ease;
+}
+
+.history li:hover {
+  background: rgba(255, 255, 255, .12);
+}
+
+.chat-title {
+  color: white;
+  font-size: 15px;
+  font-weight: 500;
+
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.chat-time {
+  color: #c7c7c7;
+  font-size: 12px;
+}
+
+.history li.active {
+  background: rgba(255, 255, 255, .18);
+}

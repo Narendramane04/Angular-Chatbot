@@ -1,0 +1,19 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.app-container {
+  display: flex;
+  height: 100vh;
+}
+
+app-sidebar {
+  width: 300px;
+  flex-shrink: 0;
+}
+
+app-chat-window {
+  flex: 1;
+}

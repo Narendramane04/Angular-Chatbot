@@ -1,0 +1,22 @@
+<div class="sidebar">
+  <h2>🤖 Angular Chatbot</h2>
+
+  <button class="new-chat" (click)="newChat()">
+    + New Chat
+  </button>
+
+  <!-- <div class="history">
+    <p *ngIf="chatService.historymessages.length === 0">No chats yet</p>
+    <div *ngFor="let message of chatService.historymessages">
+      > {{ message.text }}    {{ message.timestamp | date:'short' }}
+    </div>
+  </div> -->
+  <ul>
+    <li *ngFor="let message of chatService.historymessages">
+      <div class="chat-title">{{ message.text }}</div>
+      <div class="chat-time">
+        {{ message.timestamp | date:'MMM d, h:mm a' }}
+      </div>
+    </li>
+  </ul>
+</div> 

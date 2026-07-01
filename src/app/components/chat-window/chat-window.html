@@ -1,0 +1,27 @@
+<div class="chat-window">
+  <!-- Welcome Screen -->
+  <div *ngIf="this.latestResponse.length === 0">
+    <div class="welcome">
+      <h1>Welcome 👋</h1>
+      <p>How can I help you today?</p>
+    </div>
+    <div>
+      <app-chat-input (inputMessage)="inputfromChild($event)"></app-chat-input>
+    </div>
+  </div>
+
+  <div>
+    <div *ngFor="let data of this.latestResponse; let i = index">
+      <div class="Question">{{inputMessages[i]}}</div>
+      <div class="message">{{ data }}</div>
+    </div>
+    <div *ngIf="this.chatService.isThinking" [ngClass]="chatService.isThinking ? 'thinking' : ''">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    <div *ngIf="this.latestResponse.length !== 0">
+      <app-chat-input (inputMessage)="inputfromChild($event)"></app-chat-input>
+    </div>
+  </div>
+</div>
